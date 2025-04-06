@@ -1,6 +1,4 @@
-## Agent Framework Comparisons
-
-### Solana Agent vs OpenAI Agents SDK
+## Solana Agent vs OpenAI Agents SDK
 
 | Feature                | Solana Agent                                   | OpenAI Agents SDK                              |
 |------------------------|-----------------------------------------------|-----------------------------------------------|
@@ -33,7 +31,7 @@
 
 ---
 
-### Solana Agent vs CrewAI
+## Solana Agent vs CrewAI
 
 | Feature                | Solana Agent                                   | CrewAI                                        |
 |------------------------|-----------------------------------------------|-----------------------------------------------|
@@ -48,7 +46,7 @@
 
 ---
 
-### Solana Agent vs PydanticAI
+## Solana Agent vs PydanticAI
 
 | Feature                | Solana Agent                                   | PydanticAI                                   |
 |------------------------|-----------------------------------------------|---------------------------------------------|
@@ -62,7 +60,7 @@
 
 ---
 
-### When to Use Each Framework
+## When to Use Each Framework
 
 #### Choose **Solana Agent** when:
 - You need a simple, quick-to-deploy agent system.
