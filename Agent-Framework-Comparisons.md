@@ -7,7 +7,7 @@
 | **Multi-Agent**        | Automatic specialization routing              | Direct agent-to-agent handoffs                |
 | **Memory**             | Integrated MongoDB/Zep persistence            | In-context memory within message history      |
 | **Multi-Modal**        | Full audio/text streaming built-in            | Optional voice support via add-on package     |
-| **Model Support**      | OpenAI & Gemini only                          | Any provider with OpenAI-compatible API       |
+| **Model Support**      | OpenAI only                                   | Any provider with OpenAI-compatible API       |
 | **Tool Integration**   | Class-based tools with registry               | Function decorators with `@function_tool`     |
 | **Debugging**          | Standard logging                              | Advanced tracing with visualization           |
 | **Safety**             | Basic error handling                          | Configurable guardrails for I/O validation    |
@@ -54,7 +54,7 @@
 | **Memory**             | Built-in conversation history                 | Not included                                |
 | **Multi-Agent**        | First-class multi-agent support               | Single agent focus with composition patterns|
 | **Tool Creation**      | Python classes with execute method            | Function decorators with schema             |
-| **Model Support**      | OpenAI & Gemini only                          | Integrates with many LLMs                   |
+| **Model Support**      | OpenAI only                                   | Integrates with many LLMs                   |
 | **Debugging**          | OpenAI logging                                | Pydantic Logfire integration                |
 | **Flow Control**       | Implicit routing                              | Python control flow with graph support      |
 
