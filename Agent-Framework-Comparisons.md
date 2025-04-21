@@ -10,7 +10,6 @@
 | **Model Support**      | OpenAI, Gemini, and Grok                      | Any provider with OpenAI-compatible API       |
 | **Tool Integration**   | Class-based tools with registry               | Function decorators with `@function_tool`     |
 | **Debugging**          | Standard logging                              | Advanced tracing with visualization           |
-| **Safety**             | Basic error handling                          | Configurable guardrails for I/O validation    |
 | **Output Handling**    | Streaming yield pattern                       | Structured output types with validation       |
 | **Business Focus**     | Business mission/values framework             | General purpose agent framework               |
 
