@@ -76,7 +76,6 @@
 - You want explicit control over agent handoffs.
 - Your architecture requires structured output validation.
 - You're using multiple LLM providers with OpenAI-compatible APIs.
-- You need configurable guardrails for safety.
 - You prefer a code-first approach to agent definition.
 
 #### Choose **LangGraph** when:
