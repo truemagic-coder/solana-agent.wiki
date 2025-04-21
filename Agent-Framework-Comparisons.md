@@ -9,7 +9,7 @@
 | **Multi-Modal**        | Full audio/text streaming built-in            | Optional voice support via add-on package     |
 | **Model Support**      | OpenAI only                                   | Any provider with OpenAI-compatible API       |
 | **Tool Integration**   | Class-based tools with registry               | Function decorators with `@function_tool`     |
-| **Debugging**          | Standard logging                              | Advanced tracing with visualization           |
+| **Debugging**          | Logging and Pydantic Logfire                  | Advanced tracing with visualization           |
 | **Output Handling**    | Streaming yield pattern                       | Structured output types with validation       |
 | **Business Focus**     | Business mission/values framework             | General purpose agent framework               |
 
@@ -54,7 +54,6 @@
 | **Multi-Agent**        | First-class multi-agent support               | Single agent focus with composition patterns|
 | **Tool Creation**      | Python classes with execute method            | Function decorators with schema             |
 | **Model Support**      | OpenAI only                                   | Integrates with many LLMs                   |
-| **Debugging**          | OpenAI logging                                | Pydantic Logfire integration                |
 | **Flow Control**       | Implicit routing                              | Python control flow with graph support      |
 
 ---
@@ -97,7 +96,6 @@
 
 #### Choose **PydanticAI** when:
 - You want to use multiple LLM providers in one codebase.
-- You need real-time debugging and monitoring of agent behavior.
 - You require structured responses with validation guarantees.
 - Your application needs dependency injection for easier testing.
 - You want to leverage your existing Pydantic knowledge.
