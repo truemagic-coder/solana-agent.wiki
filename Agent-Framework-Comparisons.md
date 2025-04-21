@@ -9,7 +9,7 @@
 | **Multi-Modal**        | Full audio/text streaming built-in            | Optional voice support via add-on package     |
 | **Model Support**      | OpenAI only                                   | Any provider with OpenAI-compatible API       |
 | **Tool Integration**   | Class-based tools with registry               | Function decorators with `@function_tool`     |
-| **Debugging**          | Pydantic Logfire, OpenAI logging, and terminal| Advanced tracing with visualization           |
+| **Debugging**          | Pydantic Logfire, OpenAI logging, and terminal| Tracing with visualization           |
 | **Output Handling**    | Streaming yield pattern                       | Structured output types with validation       |
 | **Business Focus**     | Business mission/values framework             | General purpose agent framework               |
 
