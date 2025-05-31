@@ -62,7 +62,7 @@
 
 #### Choose **Solana Agent** when:
 - You need a simple, quick-to-deploy agent system.
-- Multi-modal support (text/audio) is essential.
+- Multi-modal support (text/audio/images) is essential.
 - You want automatic routing between specialized agents.
 - Business mission alignment is important.
 - You prefer configuration over code.
